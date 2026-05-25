@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+report.json
+routes.txt
+top_performer.csv
+top_performer_test.csv
+outputs/
